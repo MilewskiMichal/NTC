@@ -1,9 +1,13 @@
 # -*- coding: utf-8 -*-
 """Cienka warstwa nad REST API WordPressa."""
-import json, os, subprocess, time
+import json, os, subprocess, tempfile, time
 
-ROOT = '/home/user/NTC'
-SCRATCH = '/tmp/claude-0/-home-user-NTC/c0316b99-51c3-55b4-b8f6-63501cd0faa0/scratchpad'
+# Katalog repozytorium (tools/tresc/api.py -> dwa poziomy wyżej) i katalog na
+# pliki tymczasowe z treścią żądań. Dawniej oba były wpisane na sztywno, a
+# katalog roboczy sesji znika razem z kontenerem.
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SCRATCH = os.environ.get('NTC_TMP') or os.path.join(tempfile.gettempdir(), 'ntc-tresc')
+os.makedirs(os.path.join(SCRATCH, 'wp'), exist_ok=True)
 
 
 def _env():
