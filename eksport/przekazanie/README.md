@@ -17,7 +17,7 @@ Najprościej: nowa sesja Claude Code na tym repozytorium i gałęzi `claude/sale
 ## Projekt w claude.ai (rozmowy o projekcie bez dostępu do kodu)
 
 1. Utwórz projekt, np. **NTC Andar - prowadzenie strony**.
-2. Do wiedzy projektu dodaj `PRZEKAZANIE.md` i `ntc-andar/README.md` z repozytorium.
+2. Do wiedzy projektu dodaj `PRZEKAZANIE.md` i `ntc-andar/README.md` z repozytorium (w paczce ZIP ten drugi plik nazywa się `ntc-andar-README.md`).
 3. W instrukcjach projektu napisz, że to projekt techniczny wykonawcy strony, a odpowiedzi mają się opierać na tych plikach.
 
 **Nie dodawaj tych plików do projektu dla zespołu klienta.** Klient ma swój pakiet w `eksport/wiedza-ntc-andar/`. Hasła nie trafiają do żadnego projektu.
